@@ -1,0 +1,14 @@
+{
+  "name": "Kartys Circuit Lab",
+  "short_name": "Circuit Lab",
+  "description": "Interactive electricity and electronics experiments for Class 6 to 12. Works offline.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "lang": "en-IN",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

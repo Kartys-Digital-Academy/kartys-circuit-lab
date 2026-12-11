@@ -1,0 +1,15 @@
+{
+  "name": "kartys-circuit-lab",
+  "version": "0.1.0",
+  "description": "Interactive electricity and electronics experiments for Class 6 to 12. Offline, no sign-up, MIT.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Sagar Ramula",
+  "private": false,
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check js/app.js && npm test"
+  },
+  "engines": { "node": ">=18" }
+}
